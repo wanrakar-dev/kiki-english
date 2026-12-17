@@ -1,0 +1,28 @@
+PETUALANGAN ENGLISH KIKI - CARA MEMASANG DI HP ANDROID
+
+Isi folder ini adalah aplikasi web (PWA). Setelah dipasang, game muncul di HP
+dengan ikon sendiri, terbuka layar penuh, dan tetap bisa dimainkan tanpa internet.
+
+LANGKAH 1 - Taruh di internet (pakai laptop/komputer, sekali saja)
+ 1. Ekstrak file zip ini sampai menjadi satu folder.
+ 2. Buka https://app.netlify.com/drop di browser.
+ 3. Seret (drag) folder tadi ke kotak di halaman itu.
+ 4. Tunggu sebentar, lalu salin alamat situs yang muncul (berakhiran .netlify.app).
+ 5. Buat akun Netlify gratis dan "claim" situsnya. Situs tanpa akun akan dihapus otomatis.
+
+LANGKAH 2 - Pasang di HP Android
+ 1. Buka alamat .netlify.app tadi di Google Chrome.
+ 2. Ketuk menu titik tiga, lalu pilih "Instal aplikasi" atau "Tambahkan ke layar utama".
+ 3. Ikon Kiki muncul di layar HP. Selesai.
+
+LANGKAH 3 (opsional) - Membuat file APK
+ 1. Buka https://www.pwabuilder.com dan tempelkan alamat .netlify.app tadi.
+ 2. Pilih Android, lalu unduh paketnya.
+ 3. Di dalam zip hasil unduhan ada file .apk untuk dipasang di HP
+    (aktifkan izin "pasang dari sumber tidak dikenal" saat diminta).
+
+CATATAN
+ - Bintang, stiker, dan profil tersimpan di HP masing-masing dan tidak ikut
+   pindah dari versi yang dibuka lewat Claude.
+ - Kalau game diperbarui, ulangi Langkah 1 dengan folder versi baru
+   (seret ke halaman "Deploys" situs yang sama di Netlify).
